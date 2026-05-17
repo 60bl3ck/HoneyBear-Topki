@@ -1,0 +1,14 @@
+name: HoneyBear-Topki
+version: 1.0-SNAPSHOT
+main: pl.blackcode.honeybeartopki.HoneyBearTopkiPlugin
+api-version: '1.21'
+author: 60bl3ck
+softdepend:
+  - Vault
+
+commands:
+  topka:
+    description: Otwiera ranking serwera
+    usage: /topka
+    aliases:
+      - topki

@@ -1,0 +1,17 @@
+prefix: "<#FFD35C><bold>TOPKI</bold><reset> <dark_gray>• "
+
+no-permission: "<#ff4d4d>Nie masz uprawnień do tej komendy."
+reload-success: "<#7DFF26>Konfiguracja pluginu została przeładowana."
+only-player: "<#ff4d4d>Ta komenda jest tylko dla gracza."
+
+vault-missing: "<#ff4d4d>Vault nie został znaleziony, topka najbogatszych nie jest dostępna."
+no-data: "<#ff4d4d>Brak danych do wyświetlenia."
+your-position-none: "<#ff4d4d>Nie jesteś jeszcze w tej topce."
+
+category:
+  playtime: "Czas gry"
+  mob_kills: "Zabite moby"
+  deaths: "Śmierci"
+  richest: "Najbogatsi"
+  distance: "Przebyty dystans"
+  max_level: "Największy lvl"
